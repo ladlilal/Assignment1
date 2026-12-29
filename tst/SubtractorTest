@@ -1,0 +1,7 @@
+public class SubtractorTest {
+   public void testSubtractor() {
+     Subtractor subtractor = new Subtractor();
+     int result = subtractor.sub(1,2);
+     assert(result==1);
+   }
+}
